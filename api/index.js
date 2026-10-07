@@ -1,4 +1,7 @@
 export default async function handler(req, res) {
+  {
+  "regions": ["cpt1"]
+}
   // Read target URL from query parameter
   const targetUrl = req.query.url;
   if (!targetUrl) {
